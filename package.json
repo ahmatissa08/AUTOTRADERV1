@@ -1,0 +1,31 @@
+{
+  "name": "autotrader-bot",
+  "version": "2.0.0",
+  "description": "Bot de trading automatique Binance avec dashboard temps réel",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test": "node backend/test-connection.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "binance": "^2.8.0",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "node-binance-api": "latest",
+    "ws": "^8.16.0",
+    "winston": "^3.11.0",
+    "winston-daily-rotate-file": "^4.7.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "AutoTrader Bot",
+  "license": "MIT"
+}
